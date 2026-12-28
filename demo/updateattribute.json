@@ -1,0 +1,11 @@
+{
+  "flow" : {
+    "createdTimestamp" : 1798468421610,
+    "description" : "",
+    "identifier" : "updateattribute",
+    "lastModifiedTimestamp" : 1798468421610,
+    "name" : "update_attribute",
+    "versionCount" : 0
+  },
+  "latest" : false
+}
