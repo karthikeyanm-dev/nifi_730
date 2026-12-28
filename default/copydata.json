@@ -1,0 +1,11 @@
+{
+  "flow" : {
+    "createdTimestamp" : 1798468027985,
+    "description" : "",
+    "identifier" : "copydata",
+    "lastModifiedTimestamp" : 1798468027985,
+    "name" : "copy_data",
+    "versionCount" : 0
+  },
+  "latest" : false
+}
